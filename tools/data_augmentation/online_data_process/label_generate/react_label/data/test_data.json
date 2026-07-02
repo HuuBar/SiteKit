@@ -1,0 +1,43 @@
+{
+    "query_cn": "帮忙看看WiFi设置里哪个是隐藏选项，顺便问下网络IP冲突了CPE怎么设置比较好",
+    "query_en": "Can you help me find out which option is hidden in the WiFi settings? By the way, if there is a network IP conflict, how can I set up the CPE better?",
+    "query_ar": "هل يمكنك مساعدتي في معرفة الخيار المخفي في إعدادات WiFi؟ بالمناسبة، في حالة وجود تعارض في IP للشبكة، كيف يمكنني إعداد CPE بشكل أفضل؟",
+    "history_cn": [],
+    "history_en": [],
+    "history_ar": [],
+    "react_label_en": [],
+    "categories": [
+      "如何隐藏或取消隐藏Wi-Fi名称",
+      "如何修改CPE的 IP 地址和 IP 地址分配范围"
+    ],
+    "intent_label_en": {
+      "task_decomposition": [
+        {
+          "task_num": 1,
+          "intent": "API",
+          "sub_task": "Can you help me find out which option is hidden in the WiFi settings?"
+        },
+        {
+          "task_num": 2,
+          "intent": "QA",
+          "sub_task": "if there is a network IP conflict, how can I set up the CPE better?"
+        }
+      ],
+      "language": "EN"
+    },
+    "intent_label_ar": {
+      "task_decomposition": [
+        {
+          "task_num": 1,
+          "intent": "QA",
+          "sub_task": "هل يمكنك مساعدتي في معرفة الخيار المخفي في إعدادات الواي فاي؟"
+        },
+        {
+          "task_num": 2,
+          "intent": "QA",
+          "sub_task": "إذا كانت هناك مشكلة تضارب في عناوين IP للشبكة، فكيف يمكنني إعداد جهاز CPE بشكل أفضل؟"
+        }
+      ],
+      "language": "AR"
+    }
+  }

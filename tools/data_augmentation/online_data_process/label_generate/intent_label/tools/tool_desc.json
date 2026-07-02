@@ -1,0 +1,396 @@
+[
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_wifi_channel",
+                "description": "设置wifi/wlan的信道",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "channel": {
+                            "type": "int",
+                            "description": "wifi信道数值, 输入为整数"
+                        }
+                    },
+                    "required": ["channel"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/multi-security-settings-ex",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_wifi_bandwidth",
+                "description": "设置wifi/wlan的带宽",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "bandwidth": {
+                            "type": "int",
+                            "description": "wifi带宽数值, 输入为整数"
+                        }
+                    },
+                    "required": ["bandwidth"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/multi-security-settings-ex",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_wifi_enable",
+                "description": "设置wifi网络为打开或关闭",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/status-switch-settings",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_5G_priority",
+                "description": "设置5G优选状态为打开或关闭",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/wlandbho",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_wifi_name",
+                "description": "设置wifi名称",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "name": {
+                            "type": "string",
+                            "description": "wifi名称, 输入为字符串"
+                        }
+                    },
+                    "required": ["name"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/multi-basic-settings",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_wifi_password",
+                "description": "设置wifi密码",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "password": {
+                            "type": "string",
+                            "description": "wifi密码, 输入为字符串"
+                        }
+                    },
+                    "required": ["password"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/user/pwd",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_wifi_broadcast",
+                "description": "隐藏或取消隐藏wifi",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "int",
+                            "description": "是否隐藏, 枚举值: {0, 1}, 0表示隐藏, 1表示取消隐藏, 只能输入0或1"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/multi-basic-settings",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_intelligent_func",
+                "description": "打开或关闭智联(智能覆盖连接)功能",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/wlan/wlanintelligent",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "WiFi"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_ip_address",
+                "description": "设置IP地址",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "address": {
+                            "type": "string",
+                            "description": "IP地址"
+                        }
+                    },
+                    "required": ["address"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/dhcp/settings",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "修改IP地址"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_data_limit",
+                "description": "设置月度流量上限额度",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "limit": {
+                            "type": "string",
+                            "description": "流量上限值, 格式为xxMB或xxGB"
+                        }
+                    },
+                    "required": ["limit"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/monitoring/start_date",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "流量"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_game_turbo",
+                "description": "打开或关闭游戏加速模式",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/appturbo/control",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "游戏加速"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_5G_mode",
+                "description": "打开或关闭5G网络模式",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/net/net-mode",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "5G网络"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_firewall",
+                "description": "打开或关闭防火墙功能",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/security/firewall-switch",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "防火墙"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "get_dns_info",
+                "description": "获取设备的DNS服务器的ipv4或ipv6地址",
+                "parameters": {}
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/device/information",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "DNS"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "get_serial_number",
+                "description": "获取设备的SN序列号",
+                "parameters": {}
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/device/information",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "SN"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "set_login_password",
+                "description": "修改用户登录密码",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "old_password": {
+                            "type": "string",
+                            "description": "原始密码字符串"
+                        },
+                        "new_password": {
+                            "type": "string",
+                            "description": "新密码字符串"
+                        }
+                    },
+                    "required": ["old_password", "new_password"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/user/password_scram",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "修改密码"
+    },
+    {
+        "description": {
+            "type": "function",
+            "function": {
+                "name": "switch_data_mode",
+                "description": "打开或关闭数据业务，可控制无线(3G/4G)数据开关",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "action": {
+                            "type": "string",
+                            "description": "开关动作, 枚举值: {ON, OFF}, ON表示打开, OFF表示关闭, 只能输入ON或OFF"
+                        }
+                    },
+                    "required": ["action"]
+                }
+            }
+        },
+        "config": {
+            "url": "http://192.168.8.1/api/dialup/mobile-dataswitch",
+            "headers": ["Content-Type: application/json"]
+        },
+        "label": "数据业务"
+    }
+]

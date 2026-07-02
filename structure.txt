@@ -1,0 +1,150 @@
+卷 SystemDisk 的文件夹 PATH 列表
+卷序列号为 ACB0-B76A
+C:.
+|   .gitignore
+|   README.md
+|   requirements.txt
+|   structure.txt
+|   
++---mbb_agent
+|   \---mbb_trans_split
+|           README.md
+|           restore_with_params.py
+|           step1_clean_data.py
+|           step2_compare_lines_updated.py
+|           step3_split_and_index.py
+|           
+\---tools
+    |   README.md
+    |   
+    +---automated_evaluation
+    |       evaluation_function.py
+    |       language_check.py
+    |       model_result_evaluate.py
+    |       prompt.py
+    |       request_model_api.py
+    |       utils.py
+    |       
+    +---data_augmentation
+    |   +---decomposition
+    |   |       README.md
+    |   |       restore_with_params.py
+    |   |       step1_clean_data.py
+    |   |       step2_compare_lines_updated.py
+    |   |       step3_split_and_index.py
+    |   |       
+    |   \---online_data_process
+    |       +---data_assessment
+    |       |       online_data_assessment.py
+    |       |       prompt.py
+    |       |       
+    |       +---data_produce
+    |       |       online_data_produce.py
+    |       |       prompt.py
+    |       |       
+    |       +---data_translate
+    |       |       quality_check.py
+    |       |       translate_by_googletrans_for_en.py
+    |       |       
+    |       +---label_generate
+    |       |   +---config
+    |       |   |       config.py
+    |       |   |       language_config.py
+    |       |   |       
+    |       |   +---intent_label
+    |       |   |   |   dialog_pre.py
+    |       |   |   |   
+    |       |   |   +---data
+    |       |   |   |       test_data.json
+    |       |   |   |       test_output.json
+    |       |   |   |       
+    |       |   |   +---gen_intent_label
+    |       |   |   |       intent_gen.py
+    |       |   |   |       prompt.py
+    |       |   |   |       
+    |       |   |   \---tools
+    |       |   |           tools.py
+    |       |   |           tool_desc.json
+    |       |   |           
+    |       |   +---intent_label_ar
+    |       |   |       gen_intent_label_ar.py
+    |       |   |       
+    |       |   +---rag_label
+    |       |   |   |   generate_rag_label_en_ar.py
+    |       |   |   |   merge_rag_label_and_rag_en_ar.py
+    |       |   |   |   
+    |       |   |   \---processors
+    |       |   |           rag_label_generator.py
+    |       |   |           rag_label_processor.py
+    |       |   |           
+    |       |   \---react_label
+    |       |       |   generate_react_label.py
+    |       |       |   helpers.py
+    |       |       |   
+    |       |       +---data
+    |       |       |       test_data.json
+    |       |       |       
+    |       |       +---generators
+    |       |       |       api_label_generator.py
+    |       |       |       qa_label_generator.py
+    |       |       |       
+    |       |       \---llm
+    |       |               prompt.py
+    |       |               response_gen.py
+    |       |               
+    |       +---label_quality_check
+    |       |   +---intent_label
+    |       |   |   |   check_all.py
+    |       |   |   |   format_check.py
+    |       |   |   |   language_check.py
+    |       |   |   |   README.md
+    |       |   |   |   semantics_check.py
+    |       |   |   |   trans_jsonl.py
+    |       |   |   |   
+    |       |   |   \---intent_json
+    |       |   |           example.json1
+    |       |   |           
+    |       |   \---react_label
+    |       |           judge.py
+    |       |           
+    |       \---utils
+    |           |   file_processor.py
+    |           |   langchain_message_adapter.py
+    |           |   load_data.py
+    |           |   rag_data_loader.py
+    |           |   tool_data.py
+    |           |   
+    |           +---llm
+    |           |   |   langchain_llm.py
+    |           |   |   request_llm.py
+    |           |   |   request_model_api.py
+    |           |   |   
+    |           |   \---config
+    |           |           config.py
+    |           |           
+    |           \---translate
+    |               |   translate_api.py
+    |               |   
+    |               \---prompt
+    |                       prompt_for_qa_translate.py
+    |                       prompt_for_tranlate_quality_check.py
+    |                       
+    \---prompt_tuning
+        \---GEPA
+            |   config.py
+            |   main.py
+            |   README.md
+            |   requirements.txt
+            |   utils.py
+            |   
+            +---llm
+            |       lite_custom.py
+            |       request_llm.py
+            |       
+            +---optimize
+            |       gepa.py
+            |       judge.py
+            |       
+            \---prompt
+                    intent_prompt.py
+                    

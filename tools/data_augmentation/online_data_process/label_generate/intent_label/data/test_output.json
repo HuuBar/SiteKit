@@ -1,0 +1,131 @@
+[
+    {
+        "query":"can you also adjust the bandwidth to 40MHz to further boost the speed?",
+        "language":"en",
+        "history":[
+            {
+                "role":"user",
+                "content":"the network is crawling, can you rapidly switch wlan to channel 9?"
+            },
+            {
+                "role":"assistant",
+                "content":"I have successfully switched the WLAN to channel 9. The WiFi channel has been changed to 9 as requested. This should help improve your network performance."
+            }
+        ],
+        "intent_label":{
+            "task_decomposition":[
+                {
+                    "task_num":1,
+                    "intent":"API",
+                    "sub_task":"can you also adjust the bandwidth to 40MHz to further boost the speed?"
+                }
+            ],
+            "language":"en"
+        },
+        "rag_label":{
+            "knowledge":{
+
+            },
+            "tools":[
+                {
+                    "type":"function",
+                    "function":{
+                        "name":"set_wifi_channel",
+                        "description":"设置wifi\/wlan的信道",
+                        "parameters":{
+                            "type":"object",
+                            "properties":{
+                                "channel":{
+                                    "type":"int",
+                                    "description":"wifi信道数值, 输入为整数"
+                                }
+                            },
+                            "required":[
+                                "channel"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "type":"function",
+                    "function":{
+                        "name":"set_wifi_bandwidth",
+                        "description":"设置wifi\/wlan的带宽",
+                        "parameters":{
+                            "type":"object",
+                            "properties":{
+                                "bandwidth":{
+                                    "type":"int",
+                                    "description":"wifi带宽数值, 输入为整数"
+                                }
+                            },
+                            "required":[
+                                "bandwidth"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "react_label":[
+            {
+                "role":"assistant",
+                "content":{
+                    "thought":"Thought: The user wants to adjust the WiFi bandwidth to 40MHz to improve network speed. I have the appropriate tool for this task.\nAction: set_wifi_bandwidth\nAction Input: \"40\"\n",
+                    "tool_name":"set_wifi_bandwidth",
+                    "args":{
+                        "bandwidth":"40"
+                    },
+                    "tool_result":"wifi带宽已改为{\"bandwidth\": \"40\"}"
+                }
+            },
+            {
+                "role":"assistant",
+                "content":{
+                    "final_answer":"I have successfully adjusted the WiFi bandwidth to 40MHz. This should further boost your network speed. Let me know if you need any more assistance!"
+                }
+            }
+        ],
+        "categories":[
+            "set_wifi_bandwidth"
+        ],
+        "dataset":"一级维度-二级维度(-三级维度)",
+        "intent_model":{
+            "task_decomposition":[
+                {
+                    "task_num":1,
+                    "intent":"API",
+                    "sub_task":"adjust the bandwidth to 40MHz"
+                },
+                {
+                    "task_num":2,
+                    "intent":"API",
+                    "sub_task":"rapidly switch wlan to channel 9"
+                }
+            ],
+            "language":"EN"
+        },
+        "react_model":[
+            {
+                "role":"assistant",
+                "content":{
+                    "thought":"I need to adjust the WiFi bandwidth to 40MHz. I have the necessary tool for this.\n\nAction: set_wifi_bandwidth\nAction Input: {\"bandwidth\": \"40\"}",
+                    "tool_name":"set_wifi_bandwidth",
+                    "args":{
+                        "bandwidth":"40"
+                    },
+                    "tool_result":"wifi带宽已改为{\"bandwidth\": \"40\"}"
+                }
+            },
+            {
+                "role":"assistant",
+                "content":{
+                    "final_answer":"I have successfully adjusted the WiFi bandwidth to 40MHz. This should further boost your network speed. Let me know if you need any more assistance!"
+                }
+            }
+        ],
+        "input_token_num":1250,
+        "output_token_num":249,
+        "time_usage":"5.166s"
+    }
+]

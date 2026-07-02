@@ -1,0 +1,5 @@
+openai
+langchain~=0.3.27
+langchain-core~=0.3.79
+googletrans~=4.0.2
+dspy==3.0.4
